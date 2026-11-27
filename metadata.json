@@ -1,0 +1,8 @@
+{
+  "name": "Queue Hub",
+  "description": "Virtual queue management platform for hospitals, IT support teams, government offices, and service organizations with customer check-in, staff capacity controls, and AI-assisted request triage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
